@@ -3,7 +3,7 @@ import { doneCount, type Progress } from "../lib/progress";
 import { BookIcon } from "./Icons";
 
 export const Header = () => (
-  <header className="flex items-center justify-between gap-3 pt-5 pb-1">
+  <header className="flex items-center justify-between gap-3 pt-5 pb-1" style={{ paddingLeft: "calc(88px + env(safe-area-inset-left))" }}>
     <div className="flex items-center gap-3">
       <span className="grid h-11 w-11 place-items-center rounded-2xl bg-brand text-white shadow-sm">
         <BookIcon className="h-6 w-6" />
